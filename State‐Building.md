@@ -11,3 +11,4 @@ once a state reaches the requirement, they cannot be downgraded, even if they no
 special states: 
 -	Nomadic: if a player chooses to not create a state, and instead wants to move around, this option is available at state creation as well as county. Nomadic states don’t have territory and population requirements. This group simply wanders around and pillages other states. Can ally with other state types
 <img width="850" height="737" alt="image0" src="https://github.com/user-attachments/assets/639b5e10-fea4-47c4-ab3f-2176aa9ead48" />
+Sample image of what a state classified as "empire" could look like
