@@ -1,0 +1,3 @@
+-	Spies:
+-	Scouting: down with at least one calvary squadron, …
+
