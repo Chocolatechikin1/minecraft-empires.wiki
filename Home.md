@@ -9,7 +9,7 @@ This mod is an RPG style mod that lets you experience what its like to create a 
 ### How the Mod Runs
 
 * Data Abstraction: Instead of 4000 entities loading in all at once, crashing your PC, this mod will abstract data. Instead of physical state management, such as having to run 10,000 blocks away to build a city, a 2D dashboard will allow you to pick a spot and construct it all from the safety of the center of your state. You can manage an economy, establish logistics and supply lines in a campaign, track changing borders, deploy legions to the frontline, and more, all within a backend system so that you experience minimal lag.
-* Immersive Render Layer: When desired, you can step out of the dashboard into the physical world, where you can see your creations generate, command your armies, and even lead them in battle.
+* Immersive Render Layer: When desired, you can step out of the dashboard into the normal game, where you can see your creations generate, command your armies, and even lead them in battle.
 
 ## Project Navigation
 Use the sidebar to check out features of this mod. ---------->
