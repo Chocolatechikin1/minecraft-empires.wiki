@@ -1,5 +1,4 @@
-
-<img width="314" height="296" alt="image" src="https://github.com/user-attachments/assets/eeadab9b-7b14-4419-9755-25929ad64f9c" />
+<img width="410" height="410" alt="image" src="https://github.com/user-attachments/assets/90900c6a-9f2b-443e-8d99-d2663a62eeac" />
 
 Welcome to the minecraft-empires wiki!
 
