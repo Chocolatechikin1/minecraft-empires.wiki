@@ -12,7 +12,7 @@ This mod is an RPG style mod that lets you experience what its like to create a 
 * Immersive Render Layer: When desired, you can step out of the dashboard into the physical world, where you can see your creations generate, command your armies, and even lead them in battle.
 
 ## Project Navigation
-Use the sidebar to check out features of this mod.
+Use the sidebar to check out features of this mod. ---------->
 * Sprints 1-10 Development Timeline
 * Mod Features
 * Future Ideas
