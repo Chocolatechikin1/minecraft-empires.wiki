@@ -1,3 +1,6 @@
+
+<img width="314" height="296" alt="image" src="https://github.com/user-attachments/assets/eeadab9b-7b14-4419-9755-25929ad64f9c" />
+
 Welcome to the minecraft-empires wiki!
 
 this wiki will detail what this mod is, what features it has, and how to download it to test yourself. I'll also post additional ideas I have for now that isn't in a sprint yet.
