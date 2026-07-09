@@ -1,4 +1,4 @@
-depending on the type of state, they will have a cap with the following:
+Each state tier will have a cap on the number of legions they can field. This is for a meaningful progression of the game, though there is a dropoff in legions when transitioning from a republic to an empire.
 - county/duchy: 1 legion
 - city-state: 2 legions
 - state: 8 legions
