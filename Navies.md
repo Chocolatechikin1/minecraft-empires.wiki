@@ -10,3 +10,6 @@ Primary surface vessel. Largest main surface ship and the primary strength of a 
 ### Capital Battleship
 Primary commanding ship. Enables quicker orders to pass to the fleet (2x speed). 15 guns each side of the ship. 100 emeralds a day to maintain. Requires a coastal city (has a border with an ocean biome) with a population of 750+ for the option to create. 1 per city. Hull depth of 7 blocks
 
+## Notes on Ship Caps
+Due to the nature of ocean generation (smaller oceans, typically detached from each other with only river connections), there may not be a ship cap, would be something to test later on.
+
