@@ -13,5 +13,5 @@ o	Taxation: for provinces only, player is able to extract taxes from the populat
 o	Internal Politics: morale, loyalty, stability metrics. These 3 metrics determine a province loyalty and sentiment. These metrics can be influenced by enemy armies present, time in conflict zone (bordering a conflict or in the conflict), loss of capital, and taxation. Too low of a metric and player risks rebellion, and if the player loses their capital and the provinces morale is too low, the province is lost immediately. (legion morale is separate)
 o	Assimilation: newly conquered regions or territories have a temporary “unrest” status, in which no taxation can be done and a military presence is required (1 cohort and each settlement inside the region must be garrisoned). Unrest period lasts for 10 days
 
-<image here>
+(image here)
 Sample image showing what the management menu could look like (mockup)
