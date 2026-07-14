@@ -1,6 +1,7 @@
 States are the default political entity in the mod. They follow a progression, the higher and larger the state, the stronger it gets.
-### Beginning States
+
 Player can create the following states with a progression of requirements needed in order to "upgrade" to the next state type
+### Beginning States
 - **county**: player controls an area equivalent to a level 2 map (512x512 area) with at least one town contained within
 - **duchy**: same as county, but with a city instead of a town
 - **city-state**: player controls an area equivalent to a level 4 map (2048x2048area) with at least one city contained within, and 2 towns as well
