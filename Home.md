@@ -15,8 +15,8 @@ This mod is an RPG style mod that lets you experience what its like to create a 
 
 ## Project Navigation
 Use the sidebar to check out features of this mod. ---------->
-* Sprints 1-10 Development Timeline
+* Sprints 1-10 Development Timeline (in README)
 * Mod Features
 * Future Ideas
-* Mod Setup and Installation
+* Mod Setup and Installation (in README)
 * How to Play
