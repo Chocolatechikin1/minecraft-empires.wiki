@@ -1,4 +1,4 @@
-Upon meeting the requirements for a battle, a battle sequence begins. There can be 2 “views” of battle, a UI “Battle Map” and a “Normal View” 
+Upon meeting the requirements for a battle, a battle sequence begins. There can be 2 “views” of battle, a UI “Battle Map” and a “Normal View.” Additionally, depending on the type of battle (normal ground battle, siege, naval battle, ambush), the UI would be different.
 ## Battle sequence
 To start a battle, enemy units must be close enough (likely within 100 blocks), which will then start the battle sequence. 
 1. The user will be prompted with the battle map, which will ask them to deploy their units in either pre-set formations or player can place the boxes representing the units to move them in custom spots. The user can then choose a battle strategy, or just drag the unit boxes as the battle takes place.
@@ -14,3 +14,6 @@ The default view of the battle. the battle takes place in a birds-eye view map (
 Default POV of the player. Exception is that the players offhead is a banner. Player can choose one unit to attach to them (a cohort, squadron, etc) and the battle would commence normally. However, player loses tactical awareness of the battle and cannot control other units. Player can switch between normal view and battle map with a button from the inventory screen. Note: If a player is killed during the fight
 -	IF PLAYER NOT PRESENT: Auto-resolve battles, if the armies are 2 AI controlled armies, the battle sequence will simply follow a set doctrine/strategy and that combined with unit stats and fortification/enemy army stats will determine the outcome of the battle in a set amount of time
 
+<img width="633" height="618" alt="image" src="https://github.com/user-attachments/assets/e9fbbab9-90e5-41e3-8d97-b201ae6c9423" />
+
+Sample UI of what a siege could look like.
