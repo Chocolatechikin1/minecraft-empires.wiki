@@ -7,4 +7,4 @@
 * Machine learning AI States
 * Storymodes / Quests
 * Marines
-* Coastal Cities
+* Navies, custom-implemented realism controls
