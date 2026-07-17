@@ -8,3 +8,4 @@
 * Storymodes / Quests
 * Marines
 * Navies, custom-implemented realism controls
+* Client states
