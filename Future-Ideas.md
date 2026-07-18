@@ -9,3 +9,4 @@
 * Marines
 * Navies, custom-implemented realism controls
 * Client states
+* Province resource production: certain regions produce certain materials or gear
