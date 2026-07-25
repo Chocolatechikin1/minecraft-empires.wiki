@@ -15,5 +15,5 @@ The following actions can be done while managing a province. To maintain control
 *	Internal Politics: morale, loyalty, stability metrics. These 3 metrics determine a province loyalty and sentiment. These metrics can be influenced by enemy armies present, time in conflict zone (bordering a conflict or in the conflict), loss of capital, bordering uncontrolled territory, and taxation. Too low of a metric and player risks rebellion, and if the player loses their capital and the provinces morale is too low, the province is lost immediately. (legion morale is separate)
 *	Assimilation: newly conquered regions or territories have a temporary “unrest” status, in which no taxation can be done and a military presence is required (1 cohort and each settlement inside the region must be garrisoned). Unrest period lasts for 10 days
 
-(image here)
+<img width="1224" height="750" alt="image" src="https://github.com/user-attachments/assets/7a7d73a6-5127-43e6-8ff3-008080f0cd88" />
 Sample image showing what the management menu could look like (mockup)
