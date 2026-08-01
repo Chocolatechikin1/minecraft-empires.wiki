@@ -12,3 +12,4 @@
 ---
 * Client states
 * Province resource production: certain regions produce certain materials or gear
+* Algorithm that analyzes a battle "state" and plays specific audio accordingly
