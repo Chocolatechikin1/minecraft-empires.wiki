@@ -1,4 +1,4 @@
-Upon meeting the requirements for a battle, a battle sequence begins. There can be 2 “views” of battle, a UI “Battle Map” and a “Normal View.” Additionally, depending on the type of battle (normal ground battle, siege, naval battle, ambush), the UI would be different.
+Upon meeting the requirements for a battle, a battle sequence begins. There can be 2 “views” of battle, a UI “Battle Map” and a “Normal View.” Additionally, depending on the type of battle (normal ground battle, siege, naval battle, ambush), the UI would be different (though not necessarily, most should just follow the base battle map).
 ## Battle sequence
 To start a battle, enemy units must be close enough (likely within 100 blocks), which will then start the battle sequence. 
 1. The user will be prompted with the battle map, which will ask them to deploy their units in either pre-set formations or player can place the boxes representing the units to move them in custom spots. The user can then choose a battle strategy, or just drag the unit boxes as the battle takes place.
