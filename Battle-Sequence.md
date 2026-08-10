@@ -17,3 +17,7 @@ Default POV of the player. Exception is that the players offhead is a banner. Pl
 <img width="633" height="618" alt="image" src="https://github.com/user-attachments/assets/e9fbbab9-90e5-41e3-8d97-b201ae6c9423" />
 
 Sample UI of what a siege could look like.
+
+<img width="633" height="400" alt="image" src="https://github.com/user-attachments/assets/c36c9222-8b0b-415a-8a1e-59be6df30ecf" />
+
+Sample UI of what a standard battle could look like.
