@@ -6,6 +6,12 @@ Each cohort will have a score from 1-100 for endurance, strength, health, speed,
 * Health: the health of the cohort, defaults to 100 for all new units and will typically follow a downward trend, unit cannot heal once damage is taken
 * Speed: movement and flanking capability
 * Morale: controls unit cohesion, a low morale can result in routs, desertions, or mutiny
+Current stat progression, subject to change:
+## Progression
+For every battle a unit takes part in and survives, they gain XP. Stats are applied in the following:
+- Round-robin: every 50 xp gained, the unit earns 1 stat point. Instead of randomly choosing a stat or letting the player choose, the mod cycles through each stat
+- Veteran bonus: Every battle a unit survives, an xp multiplier is applied, incrementing by .1 for each battle. for example, a cohort which survived 5 battles gets a 1.5x xp multiplier
+- Gear upgrades: when cohorts hit certain total xp milestones, their gear that they have is automatically upgraded
 ## Unit composition
 Units can lose individual soldiers during battle, in which the unit numbering and ordering will remain the same, until all soldiers In the unit are wiped out, in which the unit then disappears from the management menu
 
