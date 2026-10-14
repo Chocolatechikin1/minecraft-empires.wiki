@@ -18,4 +18,7 @@ The following 2 tiers have the same minimum size requirement, but difference in 
 -	**Nomadic**: if a player chooses to not create a state, and instead wants to move around, this option is available at state creation as well as county. Nomadic states don’t have territory and population requirements. This group simply wanders around and pillages other states. Can ally with other state types
 - **Pillager Confederations**: Randomly generated throughout the world, these states are entirely AI controlled and cannot be controlled by a player. They have the rough size of kingdoms, however they don't have any settlements, except a single large "pillager capital." These states will launch periodic raids into neighboring regions. They cannot conquer territory, however, they can cause other states to lose the territory they move through (meaning in theory they can end states).
 <img width="850" height="737" alt="image0" src="https://github.com/user-attachments/assets/639b5e10-fea4-47c4-ab3f-2176aa9ead48" />
+
 Sample image of what a state classified as "empire" could look like
+<img width="1560" height="560" alt="maplayout" src="https://github.com/user-attachments/assets/72ec0b83-37b6-4b44-9883-d631e3556c6a" />
+Planned Map Design
